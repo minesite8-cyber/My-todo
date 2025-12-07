@@ -1,0 +1,21 @@
+{
+  "name": "My works",
+  "short_name": "Todolist",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0078d4",
+  "description": "Bu mening birinchi PWA ilovam",
+  "icons": [
+    {
+      "src": "https://chatgpt.com/backend-api/estuary/content?id=file_000000005adc72468f3830ff499daccc&ts=490302&p=fs&cid=1&sig=9ba34a9ad0fb3eb76181efef9a1ab16f6b3cf6cbb8987663a7ac68eab46f75ec&v=0",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://chatgpt.com/backend-api/estuary/content?id=file_000000004b9c7246962db49aa1caeb5d&ts=490302&p=fs&cid=1&sig=83ba4269dd7095ee460094d08e0ca12fd10282640a0aaff55770fb1c7ad00d06&v=0",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
